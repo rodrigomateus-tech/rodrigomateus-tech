@@ -1,12 +1,12 @@
 <img align="right" width="320" src="./super-choque.png" alt="Super Choque" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=FACC15&vCenter=true&width=460&lines=Ol%C3%A1%2C+eu+sou+o+Rodrigo+Mateus!;Desenvolvedor+%26+IA+Aplicada;Automa%C3%A7%C3%A3o%2C+Backend+%26+QA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=FACC15&vCenter=true&width=460&lines=Ol%C3%A1%2C+eu+sou+o+Rodrigo+Mateus!;Desenvolvedor+%26+IA+Intern;Automa%C3%A7%C3%A3o%2C+Backend+%26+QA" alt="Typing SVG" />
 </a>
 
-Atualmente sou graduando em **Sistemas de Informação** na Universidade Veiga de Almeida (UVA) e atuo como estagiário de **Desenvolvimento com IA Aplicada** no Mercado Eletrônico. Tenho foco em automação inteligente de processos, arquitetura backend, qualidade de software (QA) e construção de soluções orientadas a dados.
+Atualmente sou graduando em **Sistemas de Informação** na Universidade Veiga de Almeida (UVA) e atuo como estagiário de **IA Intern** no Mercado Eletrônico. Tenho foco em automação inteligente de processos, arquitetura backend, qualidade de software (QA) e construção de soluções orientadas a dados.
 
-### Connect with me!
+### Conecte-se comigo!
 
 [![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=FACC15)](mailto:r.mateusprofi@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/rodrigo-mateus-ti/)
