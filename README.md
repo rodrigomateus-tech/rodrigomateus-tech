@@ -14,7 +14,7 @@ Aplico práticas de **Qualidade de Software (QA)** e testes automatizados para g
 
 [![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=FACC15)](mailto:r.mateusprofi@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnpNOCAxOUg1VjloM3YxMHpNNi41IDcuNzNjLS45NyAwLTEuNzUtLjc5LTEuNzUtMS43NnMuNzgtMS43NiAxLjc1LTEuNzYgMS43NS43OSAxLjc1IDEuNzYtLjc4IDEuNzYtMS43NSAxLjc2ek0xOSAxOWgtM3YtNS4zYzAtMS4yNi0uMDItMi44OC0xLjc1LTIuODgtMS43NSAwLTIuMDIgMS4zNy0yLjAyIDIuNzlWMTloLTNWOWgyLjg4djEuMzZoLjA0Yy40LS43NiAxLjM4LTEuNTYgMi44NC0xLjU2IDMuMDQgMCAzLjYgMiAzLjYgNC42VjE5eiIvPjwvc3ZnPg==)](https://www.linkedin.com/in/rodrigo-mateus-ti/)
-[![Linktree](https://img.shields.io/badge/PORTF%C3%93LIO_%26_LINKS-0D1117?style=for-the-badge&logo=linktree&logoColor=FACC15)](https://linktr.ee/mateusbksanko)
+[![Linktree](https://img.shields.io/badge/LINKS-0D1117?style=for-the-badge&logo=linktree&logoColor=FACC15)](https://linktr.ee/mateusbksanko)
 
 <br clear="right"/>
 
