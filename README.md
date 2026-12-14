@@ -1,15 +1,18 @@
 <img align="right" width="320" src="./super-choque.png" alt="Super Choque" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=FACC15&vCenter=true&width=460&lines=Ol%C3%A1%2C+eu+sou+o+Rodrigo+Mateus!;Desenvolvedor+%26+IA+Intern;Automa%C3%A7%C3%A3o%2C+Backend+%26+QA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=FACC15&vCenter=true&width=480&lines=Ol%C3%A1%2C+eu+sou+o+Rodrigo+Mateus!;IA+Aplicada%2C+Agentes+%26+RAG;Automa%C3%A7%C3%A3o+de+Processos%2C+Dados+%26+QA;Solu%C3%A7%C3%B5es+para+Ecossistemas+B2B" alt="Typing SVG" />
 </a>
 
-Atualmente sou graduando em **Sistemas de Informação** na Universidade Veiga de Almeida (UVA) e atuo como estagiário de **IA Intern** no Mercado Eletrônico. Tenho foco em automação inteligente de processos, arquitetura backend, qualidade de software (QA) e construção de soluções orientadas a dados.
+Graduando em **Sistemas de Informação** na Universidade Veiga de Almeida (UVA) e estagiário de **Desenvolvimento com IA Aplicada** no Mercado Eletrônico, atuando na construção de soluções para o ecossistema B2B.
+
+Minha experiência combina **automação inteligente de processos** (n8n, Batch e Scripts), **dados e backend** com Supabase (SQL, políticas de acesso e Edge Functions) e **engenharia de IA** — desenvolvendo pipelines **RAG** (pesquisa semântica, embeddings e bancos vetoriais), agentes orquestrados via **MCP** e extração de dados com **OCR**, sempre com foco em **Qualidade de Software (QA)** e agilidade.
 
 ### Conecte-se comigo!
 
 [![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=FACC15)](mailto:r.mateusprofi@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/rodrigo-mateus-ti/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnpNOCAxOUg1VjloM3YxMHpNNi41IDcuNzNjLS45NyAwLTEuNzUtLjc5LTEuNzUtMS43NnMuNzgtMS43NiAxLjc1LTEuNzYgMS43NS43OSAxLjc1IDEuNzYtLjc4IDEuNzYtMS43NSAxLjc2ek0xOSAxOWgtM3YtNS4zYzAtMS4yNi0uMDItMi44OC0xLjc1LTIuODgtMS43NSAwLTIuMDIgMS4zNy0yLjAyIDIuNzlWMTloLTNWOWgyLjg4djEuMzZoLjA0Yy40LS43NiAxLjM4LTEuNTYgMi44NC0xLjU2IDMuMDQgMCAzLjYgMiAzLjYgNC42VjE5eiIvPjwvc3ZnPg==)](https://www.linkedin.com/in/rodrigo-mateus-ti/)
+[![Linktree](https://img.shields.io/badge/PORTF%C3%93LIO_%26_LINKS-0D1117?style=for-the-badge&logo=linktree&logoColor=FACC15)](https://linktr.ee/mateusbksanko)
 
 <br clear="right"/>
 
@@ -48,8 +51,12 @@ Atualmente sou graduando em **Sistemas de Informação** na Universidade Veiga d
 ### GitHub Stats
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=rodrigomateus-tech&show_icons=true&bg_color=0D1117&title_color=FACC15&icon_color=38BDF8&text_color=E6EDF3&border_color=30363D&include_all_commits=true&count_private=true" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigomateus-tech&layout=compact&bg_color=0D1117&title_color=FACC15&text_color=E6EDF3&border_color=30363D" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=rodrigomateus-tech&show_icons=true&bg_color=0D1117&title_color=FACC15&icon_color=38BDF8&text_color=E6EDF3&border_color=30363D" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigomateus-tech&layout=compact&bg_color=0D1117&title_color=FACC15&text_color=E6EDF3&border_color=30363D" />
+</div>
+
+<div align="center">
+  <img height="165em" src="https://streak-stats.demolab.com?user=rodrigomateus-tech&theme=dark&background=0D1117&border=30363D&ring=FACC15&fire=38BDF8&currStreakLabel=FACC15&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
 </div>
 
 ---
