@@ -1,12 +1,14 @@
 <img align="right" width="320" src="./super-choque.png" alt="Super Choque" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=FACC15&vCenter=true&width=480&lines=Ol%C3%A1%2C+eu+sou+o+Rodrigo+Mateus!;IA+Aplicada%2C+Agentes+%26+RAG;Automa%C3%A7%C3%A3o+de+Processos%2C+Dados+%26+QA;Solu%C3%A7%C3%B5es+para+Ecossistemas+B2B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=FACC15&vCenter=true&width=480&lines=Ol%C3%A1%2C+eu+sou+o+Rodrigo+Mateus!;IA+Aplicada%2C+Agentes+%26+RAG;Automa%C3%A7%C3%A3o+de+Processos+%26+Dados;QA%2C+Testes+%26+Cultura+DevOps" alt="Typing SVG" />
 </a>
 
 Graduando em **Sistemas de Informação** na Universidade Veiga de Almeida (UVA) e estagiário de **Desenvolvimento com IA Aplicada** no Mercado Eletrônico, atuando na construção de soluções para o ecossistema B2B.
 
-Minha experiência combina **automação inteligente de processos** (n8n, Batch e Scripts), **dados e backend** com Supabase (SQL, políticas de acesso e Edge Functions) e **engenharia de IA** desenvolvendo pipelines **RAG** (pesquisa semântica, embeddings e bancos vetoriais), agentes orquestrados via **MCP** e extração de dados com **OCR**, sempre com foco em **Qualidade de Software (QA)** e agilidade.
+Minha rotina combina **automação inteligente de processos** (n8n, Batch e Scripts), **dados e backend** com Supabase (SQL, políticas de acesso e Edge Functions) e **engenharia de IA** desenvolvendo pipelines **RAG** (pesquisa semântica, embeddings e bancos vetoriais), agentes orquestrados via **MCP** e extração de dados com **OCR**.
+
+Aplico práticas de **Qualidade de Software (QA)** e testes automatizados (Gherkin/BDD) para garantir entregas confiáveis, enquanto aprofundo meus estudos em **cultura DevOps** (CI/CD, automação de deploy e cloud) e arquitetura escalável.
 
 ### Conecte-se comigo!
 
