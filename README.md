@@ -6,9 +6,9 @@
 
 Graduando em **Sistemas de Informação** na Universidade Veiga de Almeida (UVA) e estagiário de **Desenvolvimento com IA Aplicada** no Mercado Eletrônico, atuando na construção de soluções para o ecossistema B2B.
 
-Minha rotina combina **automação inteligente de processos** (n8n, Batch e Scripts), **dados e backend** com Supabase (SQL, políticas de acesso e Edge Functions) e **engenharia de IA** desenvolvendo pipelines **RAG** (pesquisa semântica, embeddings e bancos vetoriais), agentes orquestrados via **MCP** e extração de dados com **OCR**.
+Minha rotina combina **automação inteligente de processos** com n8n, **dados e backend** com Supabase (SQL, políticas de acesso e Edge Functions) e **engenharia de IA** desenvolvendo pipelines **RAG** (pesquisa semântica, embeddings e bancos vetoriais), agentes orquestrados via **MCP** e extração de dados com **OCR**.
 
-Aplico práticas de **Qualidade de Software (QA)** e testes automatizados (Gherkin/BDD) para garantir entregas confiáveis, enquanto aprofundo meus estudos em **cultura DevOps** (CI/CD, automação de deploy e cloud) e arquitetura escalável.
+Aplico práticas de **Qualidade de Software (QA)** e testes automatizados para garantir entregas confiáveis, enquanto aprofundo meus estudos em **cultura DevOps** (CI/CD, automação de deploy e cloud) e arquitetura escalável.
 
 ### Conecte-se comigo!
 
@@ -44,8 +44,6 @@ Aplico práticas de **Qualidade de Software (QA)** e testes automatizados (Gherk
 ![n8n](https://img.shields.io/badge/n8n_Automation-161B22?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 ![Supabase Edge Functions](https://img.shields.io/badge/Edge_Functions_%26_RLS_Policies-161B22?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 ![OCR](https://img.shields.io/badge/OCR_Data_Extraction-161B22?style=for-the-badge&logo=googledocs&logoColor=38BDF8)
-![Batch Script](https://img.shields.io/badge/Batch_Script-161B22?style=for-the-badge&logo=windowsterminal&logoColor=FACC15)
-![Gherkin BDD](https://img.shields.io/badge/Gherkin_%2F_BDD-161B22?style=for-the-badge&logo=cucumber&logoColor=23D96C)
 ![Agile Scrum Kanban](https://img.shields.io/badge/Agile_%7C_Scrum_%26_Kanban-161B22?style=for-the-badge&logo=jira&logoColor=38BDF8)
 
 ---
