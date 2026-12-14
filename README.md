@@ -6,7 +6,7 @@
 
 Graduando em **Sistemas de Informação** na Universidade Veiga de Almeida (UVA) e estagiário de **Desenvolvimento com IA Aplicada** no Mercado Eletrônico, atuando na construção de soluções para o ecossistema B2B.
 
-Minha experiência combina **automação inteligente de processos** (n8n, Batch e Scripts), **dados e backend** com Supabase (SQL, políticas de acesso e Edge Functions) e **engenharia de IA** — desenvolvendo pipelines **RAG** (pesquisa semântica, embeddings e bancos vetoriais), agentes orquestrados via **MCP** e extração de dados com **OCR**, sempre com foco em **Qualidade de Software (QA)** e agilidade.
+Minha experiência combina **automação inteligente de processos** (n8n, Batch e Scripts), **dados e backend** com Supabase (SQL, políticas de acesso e Edge Functions) e **engenharia de IA** - desenvolvendo pipelines **RAG** (pesquisa semântica, embeddings e bancos vetoriais), agentes orquestrados via **MCP** e extração de dados com **OCR**, sempre com foco em **Qualidade de Software (QA)** e agilidade.
 
 ### Conecte-se comigo!
 
